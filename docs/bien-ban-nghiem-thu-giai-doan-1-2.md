@@ -7,7 +7,7 @@ Ngày 04/12/2026. Trạng thái: **chưa nghiệm thu hoàn tất**, chờ các 
 | Kiểm thử hiện tại | `python -m unittest discover -s tests`: 239 kiểm thử, OK; chạy dòng lệnh, gồm kiểm thử Chromium chạy nền | Đạt kiểm tra tự động |
 | Phân tích lại log lịch sử | 130 lượt, 58 cặp, 0 lượt không ghép; nguồn giữ nguyên | Đạt kiểm tra tự động |
 | So sánh với phân tích tham chiếu | `records.json`, `pairs.json`, `metrics.json`, `per-case.json`, `confusion-matrices.json` khớp nội dung | Đạt kiểm tra tự động |
-| Trang kiểm nhãn | Phiếu xác minh đã chuẩn bị | Chưa có xác nhận độc lập |
+| Trang kiểm nhãn | 15 lỗi AuraMart xác minh trên ảnh và log 28/11; SauceDemo kiểm tay 22/23; `check_holdout.py` trên main 11/11 ĐẠT, 0 lộ nhãn; ca bất đồng SD-07:problem đã đối chiếu trace, giữ nhãn ONR | Trang đã xác nhận (10/12/2026) |
 | Huy và Mai trình diễn | Mai đã chạy độc lập `unittest` (239/239 OK) và `run_demo.py` (PASS, ghi đủ trace sự kiện) ngày 04/12/2026; `run_step8.py` chờ gói AuraMart cục bộ. | Mai đã xác nhận phần chạy độc lập |
 | Vân tái lập | Công cụ tính lại; chưa có xác nhận Vân | Chưa kiểm bởi Vân |
 | Gói bàn giao từ môi trường sạch | Chưa dựng và kiểm đủ mã, AuraMart, fixture, dữ liệu và tài khoản thử | Chưa đạt |
